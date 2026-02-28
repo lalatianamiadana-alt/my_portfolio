@@ -1,0 +1,62 @@
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradien(to right,#fdf2f8,#fce7f3);
+    color:#333;
+
+}
+
+header{
+    background-color:#db2777;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+.profile-pic{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+
+}
+section{
+    padding:50px 20px;
+    text-align:center;
+}
+
+ h1{
+   
+}
+
+
+h2{
+    margin:10px 0;
+}
+
+
+.slider{
+    background:white;
+    width:70%;
+    margin:20px auto;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.1)
+}
+.slides{
+
+}
+.slides img {
+    width: 450px;
+    height: 250px;
+    margin: 10px;
+}
+@keysliders {
+
+}
+
+footer{
+    background-color:#db2777;
+    color:white;
+    text-align:center;
+    pading:20px;
+}
